@@ -1,84 +1,137 @@
-Here is a Markdown formatted summary of the commands used on a Linux server, organized by functionality:
+Here's a markdown document organized by themes for the provided Linux server commands, focusing on their functionality:
 
 ```markdown
 # Linux Server Command Summary
 
-## System Installation and Updates
+## Package Management
+Commands related to updating, upgrading, and installing packages.
 
-### Package Management
-- **Install and update packages**: 
-  - `sudo apt install nginx`
-  - `sudo apt update`
-  - `sudo apt upgrade`
-  - `sudo apt-get install nodejs -y`
-  - `sudo apt-get install certbot python3-certbot-nginx`
-  - `sudo apt-get install mongodb-org`
-  - `sudo apt-get install gnupg`
-
-### System Operations
-- **System reboot and service management**: 
-  - `sudo restart`
-  - `sudo reboot`
-  - `sudo systemctl restart nginx`
-  - `sudo systemctl reload nginx`
-  - `sudo systemctl status nginx`
-  - `sudo systemctl restart cron`
-  - `sudo systemctl reload cron`
-
-## File and Directory Management
-
-### Navigation and Listing
-- **Navigate and list directory contents**: 
-  - `cd ..`, `cd /var/www/`, `cd nginx`, `cd sites-available`, `cd CSSFramework`, `cd /opt/scripts/`
-  - `ls`, `dir`
-
-### File Editing and Removal
-- **Modify and remove files and directories**: 
-  - `sudo nano sites-available/default`
-  - `vim default`
-  - `rm index.html`, `sudo rm -r public`, `sudo rm -r node_modules`, `sudo rm -r CSSFramework`
-  - `mkdir scripts`, `mkdir slowyouio`
-  - `del histories.text`, `rm -r histories.txt`
-
-## Networking and Security
-
-### SSL and Security
-- **Manage SSL certificates with Certbot**: 
-  - `sudo certbot --nginx`
-  - `sudo certbot --nginx -v`
-  - `sudo certbot --expand -d slowyou.io -d www.slowyou.io -d maiken.slowyou.io`
-
-### DNS and Domain Management
-- **Domain name system operations**: 
-  - `dig +noall +answer maiken.slowyou.io A`
-  - `nslookup -type=A maiken.slowyou.io`
-
-## Development and Deployment
-
-### Git and Version Control
-- **Manage application versions with Git**: 
-  - `git pull`
-  - `git clone https://github.com/torarnehave1/Myfirstwebsite`
-  - `git clone https://github.com/torarnehave1/site2`
-
-### Node.js and PM2
-- **Node.js setup and process management with PM2**: 
-  - `npm install -g npm@latest`, `sudo npm install pm2@latest -g`
-  - `pm2 start server.js --name "my-site2"`, `pm2 stop my-site2`, `pm2 list`
-
-## Script Execution
-
-### Custom Scripts
-- **Execute custom scripts for automation and setup**: 
-  - `sudo /opt/scripts/script.sh`
-  - `sudo chmod +x /opt/scripts/script.sh`
-
-## System Logging and Monitoring
-
-### Log Management
-- **Monitor and manage system logs**: 
-  - `sudo tail -n 20 /var/log/syslog`
-  - `history >> histories.txt`, `history >> var/histories/histories.txt`
+```bash
+sudo apt install nginx
+sudo apt update
+sudo apt upgrade
+apt list --upgradable
+sudo apt install certbot python3-certbot-nginx
+apt-get install nodejs -y
+sudo apt-get install gnupg
+sudo apt install mongodb-org
 ```
 
-This summary provides a structured overview of common Linux commands related to system maintenance, file management, security, development, and logging. Each section highlights a different aspect of server management, helping to understand the purpose and usage of each command within the server's operational context.
+## Navigation and File Management
+Commands for navigating directories and managing files.
+
+```bash
+ls
+cd ..
+dir
+cd etc
+cd nginx
+cd var
+cd www
+cd html
+cd CSSFramework
+cd snap
+cd histories
+cd opt
+cd server
+```
+
+## File Editing and Viewing
+Commands to create, delete, view, and edit files.
+
+```bash
+sudo nano sites-available/default
+vim default
+echo >> /etc/cron.d/cronscript
+cat /etc/apt/sources.list.d/mongodb-org-4.4.list
+```
+
+## System Control
+Commands for managing system services and rebooting the system.
+
+```bash
+sudo systemctl status nginx
+sudo systemctl restart nginx
+sudo systemctl reload nginx
+sudo systemctl status cron
+sudo reboot
+sudo restart
+```
+
+## Security and Certificates
+Commands related to securing connections and managing SSL certificates.
+
+```bash
+sudo certbot --nginx
+sudo certbot --expand -d slowyou.io -d www.slowyou.io
+sudo nginx -t
+```
+
+## Networking and DNS
+Commands for managing DNS records and network services.
+
+```bash
+dig +noall +answer maiken.slowyou.io A
+nslookup -type=A maiken.slowyou.io
+```
+
+## Software Installation via Scripts
+Commands involving the use of scripts to install and update software.
+
+```bash
+curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo /opt/scripts/script.sh
+```
+
+## Git and Version Control
+Commands for cloning repositories, pulling updates, and managing local repositories.
+
+```bash
+git pull
+git clone https://github.com/torarnehave1/Myfirstwebsite
+git clone https://github.com/torarnehave1/site2
+```
+
+## Node.js and NPM
+Commands related to Node.js and npm, including installations and managing packages.
+
+```bash
+node -v
+npm -v
+npm install -g npm@10.5.1
+npm install uuid@latest
+sudo npm install pm2@latest -g
+```
+
+## PM2 Process Manager
+Commands for managing applications with PM2, a process manager for Node.js applications.
+
+```bash
+pm2 start server.js --name "my-site2"
+pm2 list
+pm2 stop
+pm2 stop my-site2
+```
+
+## Logging and History
+Commands to view and export command histories and system logs.
+
+```bash
+history
+history >> histories.txt
+sudo tail -n 20 /var/log/syslog
+```
+
+## MongoDB Installation and Configuration
+Commands related to the installation and setup of MongoDB, a NoSQL database.
+
+```bash
+wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -
+echo "deb [arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-archive-keyring.gpg] http://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list
+```
+
+This document organizes and outlines the various Linux server commands used across different functionalities, providing a clear reference for system management and operations.
+```
+
+This structure groups similar commands together under functional headings, making it easier to understand the purpose and use of each command within a Linux server environment.
