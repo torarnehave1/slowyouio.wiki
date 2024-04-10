@@ -258,4 +258,9 @@ node app.js
 
 If everything is set up correctly, you should see the message `Server running on http://localhost:3000` in your terminal. You can then open a web browser and go to `http://localhost:3000` to see if "Hello World!" is displayed.
 
-If you see the expected output, it means your Express server is running correctly, confirming that Express is installed properly in your project directory.
+If you see the expected output, it means your Express server is running correctly, confirming that Express is installed properly in your project directory. PS C:\Users\torar\MyApps\hostinger\slowyou.io> npm list
+slowyou.io@1.0.0 C:\Users\torar\MyApps\hostinger\slowyou.io
+├── appwrite@14.0.0
+├── dotenv@16.4.5
+├── express@4.19.2
+└── node@18.20.1
