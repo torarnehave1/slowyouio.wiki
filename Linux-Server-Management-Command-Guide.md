@@ -1,56 +1,84 @@
-Here's a Markdown-formatted summary organized by the functionality of the Linux server commands that you can copy and paste into your GitHub wiki:
+Here is a Markdown formatted summary of the commands used on a Linux server, organized by functionality:
 
 ```markdown
 # Linux Server Command Summary
 
-## Package Management
+## System Installation and Updates
 
-### Installation and Updates
-- Install nginx and other packages: `sudo apt install nginx`, `sudo apt install certbot python3-certbot-nginx`, `sudo apt install mongodb-org`
-- Update package lists and upgrade packages: `sudo apt update`, `sudo apt upgrade`, `apt upgrade`
+### Package Management
+- **Install and update packages**: 
+  - `sudo apt install nginx`
+  - `sudo apt update`
+  - `sudo apt upgrade`
+  - `sudo apt-get install nodejs -y`
+  - `sudo apt-get install certbot python3-certbot-nginx`
+  - `sudo apt-get install mongodb-org`
+  - `sudo apt-get install gnupg`
 
-### Node.js and npm
-- Install Node.js and npm: `curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -`, `apt-get install nodejs -y`, `sudo npm install -g npm@latest`, `sudo npm install pm2@latest -g`
+### System Operations
+- **System reboot and service management**: 
+  - `sudo restart`
+  - `sudo reboot`
+  - `sudo systemctl restart nginx`
+  - `sudo systemctl reload nginx`
+  - `sudo systemctl status nginx`
+  - `sudo systemctl restart cron`
+  - `sudo systemctl reload cron`
 
-## Navigation and File Management
+## File and Directory Management
 
-### Directory Navigation
-- Change directories: `cd ..`, `cd etc`, `cd nginx`, `cd var`, `cd www`, `cd html`, `cd slowyouio`
-- List directory contents: `ls`, `dir`
+### Navigation and Listing
+- **Navigate and list directory contents**: 
+  - `cd ..`, `cd /var/www/`, `cd nginx`, `cd sites-available`, `cd CSSFramework`, `cd /opt/scripts/`
+  - `ls`, `dir`
 
 ### File Editing and Removal
-- Edit files with nano or vim: `sudo nano sites-available/default`, `vim default`
-- Remove files and directories: `rm index.html`, `sudo rm -r node_modules`, `sudo rm -r public`, `sudo rm -r CSSFramework`
+- **Modify and remove files and directories**: 
+  - `sudo nano sites-available/default`
+  - `vim default`
+  - `rm index.html`, `sudo rm -r public`, `sudo rm -r node_modules`, `sudo rm -r CSSFramework`
+  - `mkdir scripts`, `mkdir slowyouio`
+  - `del histories.text`, `rm -r histories.txt`
 
-## System Status and Management
+## Networking and Security
 
-### Nginx and System Services
-- Check and manage the status of nginx: `sudo systemctl status nginx`, `sudo systemctl restart nginx`, `sudo systemctl reload nginx`
-- Manage other services: `sudo systemctl status cron`, `sudo systemctl restart cron`
+### SSL and Security
+- **Manage SSL certificates with Certbot**: 
+  - `sudo certbot --nginx`
+  - `sudo certbot --nginx -v`
+  - `sudo certbot --expand -d slowyou.io -d www.slowyou.io -d maiken.slowyou.io`
 
-### Log Files
-- View syslog: `sudo tail -n 20 /var/log/syslog`
+### DNS and Domain Management
+- **Domain name system operations**: 
+  - `dig +noall +answer maiken.slowyou.io A`
+  - `nslookup -type=A maiken.slowyou.io`
 
-## Version Control
+## Development and Deployment
 
-### Git Operations
-- Clone repositories and pull updates: `git clone https://github.com/torarnehave1/Myfirstwebsite`, `git pull`
+### Git and Version Control
+- **Manage application versions with Git**: 
+  - `git pull`
+  - `git clone https://github.com/torarnehave1/Myfirstwebsite`
+  - `git clone https://github.com/torarnehave1/site2`
 
-## Security and Certificates
-
-### Secure Certificates
-- Manage SSL certificates with Certbot: `sudo certbot --nginx`, `sudo certbot --expand -d slowyou.io -d www.slowyou.io`
+### Node.js and PM2
+- **Node.js setup and process management with PM2**: 
+  - `npm install -g npm@latest`, `sudo npm install pm2@latest -g`
+  - `pm2 start server.js --name "my-site2"`, `pm2 stop my-site2`, `pm2 list`
 
 ## Script Execution
 
-### Running Scripts
-- Execute custom scripts: `sudo /opt/scripts/script.sh`
+### Custom Scripts
+- **Execute custom scripts for automation and setup**: 
+  - `sudo /opt/scripts/script.sh`
+  - `sudo chmod +x /opt/scripts/script.sh`
 
-## Database Management
+## System Logging and Monitoring
 
-### MongoDB
-- Install MongoDB: `wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -`, `echo "deb [arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-archive-keyring.gpg] http://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
-
+### Log Management
+- **Monitor and manage system logs**: 
+  - `sudo tail -n 20 /var/log/syslog`
+  - `history >> histories.txt`, `history >> var/histories/histories.txt`
 ```
 
-This summary should help provide a quick reference to the various Linux commands used for managing packages, navigating and managing files, handling system services, managing version control, and handling databases and security on a server.
+This summary provides a structured overview of common Linux commands related to system maintenance, file management, security, development, and logging. Each section highlights a different aspect of server management, helping to understand the purpose and usage of each command within the server's operational context.
