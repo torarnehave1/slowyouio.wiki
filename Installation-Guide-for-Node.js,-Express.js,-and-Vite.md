@@ -190,4 +190,72 @@ To deploy your application, you can use platforms like Heroku, Vercel, or Netlif
    heroku open
    ```
 
-This guide provides a starting point for your development with Node.js, Express.js, and Vite, including management and deployment of your application using npm and Heroku. Adjust your setup and deployment strategies as necessary to fit your specific project needs and environment.
+To check if Node.js and Express.js are installed correctly in your project directory, you can follow these steps:
+
+### 1. Verify Node.js Installation
+
+First, ensure that Node.js is installed globally on your system:
+
+```bash
+node -v
+```
+
+This command should return the version of Node.js installed, such as `v16.13.1`. If you see a version number, it means Node.js is installed properly.
+
+### 2. Check for Express in Your Project
+
+Next, you need to check if Express.js is installed in your specific project folder. Here’s how you can do that:
+
+#### Navigate to Your Project Directory
+
+Open a terminal or command prompt, and navigate to your project directory:
+
+```bash
+cd path/to/your/project
+```
+
+Replace `path/to/your/project` with the actual path to your project folder.
+
+#### Check Installed Packages
+
+Once you are in the project directory, you can list all installed npm packages, including Express, by running:
+
+```bash
+npm list
+```
+
+This command displays the tree of installed packages. To specifically check for Express:
+
+```bash
+npm list express
+```
+
+This will show you whether Express is installed in the current project and its version. If Express is installed, it will appear in the list along with its version number. If it is not installed, you will see a message indicating that it is not found in the list.
+
+### 3. Test Your Express Application
+
+Finally, the best way to check if Express is correctly set up is to run a simple Express server. Here's a basic example you can use if you don't have one set up:
+
+Create a file named `app.js` in your project directory and add the following code:
+
+```javascript
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => {
+    res.send('Hello World!');
+});
+
+const PORT = 3000;
+app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+```
+
+Save this file and run it using Node.js:
+
+```bash
+node app.js
+```
+
+If everything is set up correctly, you should see the message `Server running on http://localhost:3000` in your terminal. You can then open a web browser and go to `http://localhost:3000` to see if "Hello World!" is displayed.
+
+If you see the expected output, it means your Express server is running correctly, confirming that Express is installed properly in your project directory.
