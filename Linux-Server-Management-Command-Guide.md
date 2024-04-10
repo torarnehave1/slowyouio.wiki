@@ -1,143 +1,56 @@
-Here's a structured Markdown document that categorizes and explains the Linux commands you've used for managing a server environment:
+Here's a Markdown-formatted summary organized by the functionality of the Linux server commands that you can copy and paste into your GitHub wiki:
 
 ```markdown
-# Linux Server Management Command Guide
+# Linux Server Command Summary
 
-This guide provides a detailed breakdown of commands used for installing, configuring, and managing a Linux server, including software installation, directory management, service management, and more.
+## Package Management
 
-## 1. Installing and Updating Software
+### Installation and Updates
+- Install nginx and other packages: `sudo apt install nginx`, `sudo apt install certbot python3-certbot-nginx`, `sudo apt install mongodb-org`
+- Update package lists and upgrade packages: `sudo apt update`, `sudo apt upgrade`, `apt upgrade`
 
-- **Installing Nginx:**
-  ```bash
-  sudo apt install nginx
-  ```
-  Installs the Nginx web server, which is essential for hosting websites.
+### Node.js and npm
+- Install Node.js and npm: `curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -`, `apt-get install nodejs -y`, `sudo npm install -g npm@latest`, `sudo npm install pm2@latest -g`
 
-- **Updating Package Lists:**
-  ```bash
-  sudo apt update
-  ```
-  Updates the list of available packages and their versions, but it does not install or upgrade any packages.
+## Navigation and File Management
 
-- **Upgrading Packages:**
-  ```bash
-  sudo apt upgrade
-  ```
-  Upgrades all upgradable packages to the newest available versions.
+### Directory Navigation
+- Change directories: `cd ..`, `cd etc`, `cd nginx`, `cd var`, `cd www`, `cd html`, `cd slowyouio`
+- List directory contents: `ls`, `dir`
 
-- **Installing Node.js:**
-  ```bash
-  curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
-  sudo apt-get install nodejs -y
-  ```
-  Adds the NodeSource signing key and repository, then installs Node.js.
+### File Editing and Removal
+- Edit files with nano or vim: `sudo nano sites-available/default`, `vim default`
+- Remove files and directories: `rm index.html`, `sudo rm -r node_modules`, `sudo rm -r public`, `sudo rm -r CSSFramework`
 
-- **Changing Node.js Versions:**
-  ```bash
-  sudo npm install -g npm@latest
-  npm install -g npm@10.5.1
-  ```
-  Commands to switch between different versions of npm as needed for various dependencies.
+## System Status and Management
 
-## 2. Directory Management
+### Nginx and System Services
+- Check and manage the status of nginx: `sudo systemctl status nginx`, `sudo systemctl restart nginx`, `sudo systemctl reload nginx`
+- Manage other services: `sudo systemctl status cron`, `sudo systemctl restart cron`
 
-- **Navigating Directories:**
-  ```bash
-  cd /var/www
-  ```
-  Change the current directory to `/var/www` which is commonly used to store web content.
+### Log Files
+- View syslog: `sudo tail -n 20 /var/log/syslog`
 
-- **Listing Directory Contents:**
-  ```bash
-  ls -l
-  ```
-  Displays detailed listings of the directory contents, including permissions, number of links, owner, group, size, and timestamp.
+## Version Control
 
-- **Creating Directories:**
-  ```bash
-  mkdir scripts
-  ```
-  Creates a new directory named `scripts` in the current directory to store script files.
+### Git Operations
+- Clone repositories and pull updates: `git clone https://github.com/torarnehave1/Myfirstwebsite`, `git pull`
 
-- **Removing Directories and Files:**
-  ```bash
-  sudo rm -r CSSFramework
-  ```
-  Recursively deletes the `CSSFramework` directory and all its contents.
+## Security and Certificates
 
-## 3. Editing Configurations
+### Secure Certificates
+- Manage SSL certificates with Certbot: `sudo certbot --nginx`, `sudo certbot --expand -d slowyou.io -d www.slowyou.io`
 
-- **Editing with Nano:**
-  ```bash
-  sudo nano sites-available/default
-  ```
-  Opens the Nginx default site configuration file in Nano editor for modifications.
+## Script Execution
 
-- **Editing with Vim:**
-  ```bash
-  vim default
-  ```
-  Opens the default configuration file with Vim, allowing for text editing.
+### Running Scripts
+- Execute custom scripts: `sudo /opt/scripts/script.sh`
 
-## 4. Service Management
+## Database Management
 
-- **Checking Service Status:**
-  ```bash
-  sudo systemctl status nginx
-  ```
-  Displays the current status of the Nginx service, including whether it is active and running.
+### MongoDB
+- Install MongoDB: `wget -qO - https://www.mongodb.org/static/pgp/server-5.0.asc | sudo apt-key add -`, `echo "deb [arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-archive-keyring.gpg] http://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/4.4 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`
 
-- **Restarting Services:**
-  ```bash
-  sudo systemctl restart nginx
-  ```
-  Restarts the Nginx service to apply configuration changes or updates.
-
-- **Reloading Services:**
-  ```bash
-  sudo systemctl reload nginx
-  ```
-  Reloads the Nginx service configuration without dropping connections.
-
-## 5. Script Execution and Permissions
-
-- **Running Scripts:**
-  ```bash
-  sudo /opt/scripts/script.sh
-  ```
-  Executes a script located at `/opt/scripts/script.sh` with administrative privileges.
-
-- **Setting Executable Permissions:**
-  ```bash
-  sudo chmod +x /opt/scripts/script.sh
-  ```
-  Adds executable permissions to the script, allowing it to be run on the server.
-
-## 6. Security and Certifications
-
-- **Setting Up SSL with Certbot:**
-  ```bash
-  sudo certbot --nginx
-  ```
-  Runs Certbot for Nginx to automatically obtain and install an SSL certificate, configuring HTTPS.
-
-## 7. Version Control
-
-- **Cloning a Repository:**
-  ```bash
-  git clone https://github.com/torarnehave1/Myfirstwebsite /var/www/html/Myfirstwebsite
-  ```
-  Clones the repository "Myfirstwebsite" from GitHub into the `/var/www/html/Myfirstwebsite` directory for web hosting.
-
-## 8. Logging and System Monitoring
-
-- **Viewing System Logs:**
-  ```bash
-  sudo tail -n 20 /var/log/syslog
-  ```
-  Displays the last 20 lines of the system log, useful for troubleshooting and monitoring system activity.
-
-This guide is a comprehensive resource for managing a Linux server using the command line, catering to both basic and advanced administrative tasks.
 ```
 
-This Markdown formatted document organizes various Linux commands into categories with explanations, making it easy to understand and reference for server management tasks.
+This summary should help provide a quick reference to the various Linux commands used for managing packages, navigating and managing files, handling system services, managing version control, and handling databases and security on a server.
