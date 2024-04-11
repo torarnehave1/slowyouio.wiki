@@ -53,3 +53,4 @@ de.visualstudio.com/docs/copilot/overview
 [16] https://www.reddit.com/r/github/comments/1b9jr7u/how_does_github_copilot_workspace_under_the_hood/
 [17] https://www.youtube.com/watch?v=2nPoiUJpDaU
 [18] https://www.youtube.com/watch?v=mKzx4wDgFl8
+[19] https://resources.github.com/learn/pathways/copilot/essentials/essentials-of-github-copilot/?utm_campaign=copilot-banner&utm_medium=Resources&utm_source=learning-pathways
