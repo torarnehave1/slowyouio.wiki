@@ -5,6 +5,29 @@
 - Copilot supports a wide range of programming languages, with the quality of suggestions depending on the volume and diversity of training data for each language[4].
 - It is available as an extension for various IDEs and editors like Visual Studio Code, JetBrains IDEs, Neovim, etc.[1][4]
 
+# Visual Studio Code: Introducing GitHub Copilot
+
+## Summary
+The video introduces GitHub Copilot, a tool designed to enhance the productivity and speed of developers by assisting with coding through AI-driven suggestions, known as "Ghost Text". Once GitHub Copilot is installed and logged in, it's automatically activated. Developers can simply code as usual and Copilot will provide real-time coding suggestions.
+
+Key features of GitHub Copilot include:
+- **Ghost Text**: Automatically suggests code snippets as you type. You can accept suggestions by pressing `Tab`, or use `Control` or `Command` keys with the right arrow to accept partial suggestions. Press `Escape` to dismiss suggestions.
+- **Inline Chat**: Allows for real-time conversation with the AI to iterate on code directly in the editor, which can be triggered with `Control` or `Command` + `I`. Changes are shown in a diff view before acceptance.
+- **Dedicated Chat Area**: Found in the sidebar, similar to other AI chat tools, useful for brainstorming and solving complex coding issues.
+- **Error Resolution and Suggestions**: GitHub Copilot appears in the light bulb or quick suggestion menu to offer explanations and fixes for coding errors.
+
+## Commands for GitHub Copilot
+
+- **Activate Ghost Text**: Simply start coding, and Copilot will offer suggestions.
+- **Accept Ghost Text**: Press `Tab` to accept full suggestions or use `Control`/`Command` + `Right Arrow` for partial acceptance.
+- **Dismiss Suggestions**: Press `Escape` to dismiss the current suggestion.
+- **Inline Chat Activation**: Use `Control`/`Command` + `I` to start an inline chat with GitHub Copilot for direct code modification suggestions.
+- **Toggle Copilot**: Click on the GitHub Copilot icon in the status bar to enable or disable Copilot for specific files or languages.
+- **View Alternatives**: Press `Control`/`Command` + `Enter` to see alternative suggestions in a sidebar panel.
+
+GitHub Copilot is designed to significantly streamline the coding process, making it easier for developers to write code efficiently and with fewer errors.
+
+
 ## How does GitHub Copilot work?
 
 #### 1. Analyzing context: 
