@@ -4,7 +4,8 @@ A Business Model Canvas is a strategic management tool that provides a visual re
 
 ## The Nine Building Blocks
 
-#### 1. **Customer Segments**: Defines the different groups of people or organizations an enterprise aims to reach and serve.
+#### 1. **Customer Segments**
+Defines the different groups of people or organizations an enterprise aims to reach and serve.
 #### 2. **Value Propositions**: Describes the bundle of products and services that create value for a specific customer segment.
 #### 3. **Channels**: Outlines how a company communicates with and reaches its customer segments to deliver a value proposition.
 #### 4. **Customer Relationships**: Establishes the types of relationships a company establishes with specific customer segments.
