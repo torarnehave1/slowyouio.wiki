@@ -1,4 +1,4 @@
-# SlowYou.io Development Plan
+# SlowYou.io Development Plan 
 
 ## Core Website Structure
 - **Homepage**: Introduction to SlowYou.io and its value proposition.
