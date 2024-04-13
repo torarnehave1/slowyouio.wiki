@@ -44,6 +44,14 @@ sudo nano sites-available/default
 vim default
 echo >> /etc/cron.d/cronscript
 cat /etc/apt/sources.list.d/mongodb-org-4.4.list
+
+    Delete a single file: rm filename
+    Delete multiple files: rm file1 file2 file3
+    Delete files interactively (with confirmation): rm -i filename(s)
+    Force delete without prompting, even if write-protected: rm -f filename(s)
+    Delete files with a specific extension: rm *.txt
+    Delete a directory and its contents recursively: rm -r directory
+
 ```
 
 ## System Control
