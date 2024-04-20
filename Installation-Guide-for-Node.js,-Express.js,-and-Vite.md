@@ -2,6 +2,13 @@
 
 This comprehensive guide covers the installation of Node.js, setting up a basic Express.js server, and using Vite for modern web development. It also includes instructions on using npm (Node Package Manager) to handle project dependencies.
 
+## Installing Concurrently to run NPM run dev and node main.js
+
+```bash
+npm install concurrently --save-dev
+
+```
+
 ## Installing MySql and mysql2 (Client)
 
 ```bash
