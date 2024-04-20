@@ -75,7 +75,10 @@ Express.js is a minimal and flexible Node.js web application framework that prov
    ```
 
    Visit `http://localhost:3000` in your browser to see the 'Hello World!' message.
-
+## Installing dotenv
+```bash
+npm install dotenv
+ ```
 ## Installing Vite
 
 Vite is a modern frontend build tool that significantly improves the frontend development experience.
