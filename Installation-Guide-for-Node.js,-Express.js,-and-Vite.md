@@ -8,7 +8,20 @@ This comprehensive guide covers the installation of Node.js, setting up a basic 
 npm install concurrently --save-dev
 
 ```
+```json
+{
+  "scripts": {
+    "dev": "nodemon main.js",   // This will run main.js with nodemon
+    "main-cmd": "node main.js", // This will run main.js with node
+    "start": "concurrently \"npm run dev\" \"npm run main-cmd\""
+  }
+}
+```
 
+
+```bash
+npm start
+```
 ## Installing MySql and mysql2 (Client)
 
 ```bash
