@@ -8,7 +8,11 @@ This comprehensive guide covers the installation of Node.js, setting up a basic 
 npm install concurrently --save-dev
 
 ```
+
+### Config package.json
+
 ```json
+
 {
   "scripts": {
     "dev": "nodemon main.js",   // This will run main.js with nodemon
