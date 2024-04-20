@@ -28,6 +28,8 @@ Based on the provided information, here is a suggested start for the slowyou.io 
 SQL SYNTAX user managment
 
 -- Create users table
+
+```sql
 CREATE TABLE users (
   id INT AUTO_INCREMENT PRIMARY KEY,
   username VARCHAR(50) NOT NULL,
@@ -37,6 +39,7 @@ CREATE TABLE users (
   created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 );
+```
 
 -- Create user_profiles table
 CREATE TABLE user_profiles (
