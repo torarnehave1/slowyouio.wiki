@@ -162,8 +162,52 @@ describe('API Test', function() {
 You can run the test using the `mocha` command:
 
 ```bash
-npx mocha test.js
+PS C:\Users\torar\MyApps\slowyou.io\slowyouio> .\node_modules\.bin\mocha test.js
+
 ```
+
+mocha test.js
+
+
+  API Test
+AssertionError: expected false to be true
+    at Context.<anonymous> (file:///C:/Users/torar/MyApps/slowyou.io/slowyouio/test.js:9:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  actual: false,
+  expected: true,
+  showDiff: true,
+  operator: 'strictEqual'
+}
+    ✔ should return valid JSON
+
+
+  1 passing (41ms)
+
+PS C:\Users\torar\MyApps\slowyou.io\slowyouio> .\node_modules\.bin\mocha test.js
+
+
+  API Test
+Status: 500 Internal Server Error
+AssertionError: expected false to be true
+    at Context.<anonymous> (file:///C:/Users/torar/MyApps/slowyou.io/slowyouio/test.js:10:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  actual: false,
+  expected: true,
+  showDiff: true,
+  operator: 'strictEqual'
+}
+    1) should return valid JSON
+
+
+  0 passing (42ms)
+  1 failing
+
+  1) API Test
+       should return valid JSON:
+     Error: Request failed: AssertionError: expected false to be true
+      at Context.<anonymous> (file:///C:/Users/torar/MyApps/slowyou.io/slowyouio/test.js:16:13)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+
 
 This will run the test and print the results to the console. If the test passes, that means your API endpoint is working correctly. If the test fails, you'll see an error message that can help you diagnose the problem.
 ```
