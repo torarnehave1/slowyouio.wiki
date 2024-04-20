@@ -41,7 +41,19 @@ CREATE TABLE users (
 );
 ```
 
+
+
+```sql
+INSERT INTO users (username, email, password, role)
+VALUES ('torarne', 'torarnehave@gmail.com', 'dev_Mandala1.', 'Admin');
+```
+```sql
+INSERT INTO users (username, email, password, role)
+VALUES ('maiken', 'msneeggen@gmail.com', 'dev_Mandala24.', 'Admin');
+```
+
 -- Create user_profiles table
+```sql
 CREATE TABLE user_profiles (
   id INT AUTO_INCREMENT PRIMARY KEY,
   user_id INT NOT NULL,
@@ -51,8 +63,10 @@ CREATE TABLE user_profiles (
   profile_image VARCHAR(255),
   FOREIGN KEY (user_id) REFERENCES users(id)
 );
+```
 
 -- Create user_login_history table
+```sql
 CREATE TABLE user_login_history (
   id INT AUTO_INCREMENT PRIMARY KEY,
   user_id INT NOT NULL,
@@ -61,7 +75,7 @@ CREATE TABLE user_login_history (
   user_agent VARCHAR(255),
   FOREIGN KEY (user_id) REFERENCES users(id)
 );
-
+```
 
 ### 2. Partner Management  
 - partners table
