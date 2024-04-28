@@ -1,3 +1,7 @@
+I used the https://mockaroo.com/ it works perfectly and I can generate 1000 row of data for free.
+
+
+
 To create 100 rows of random test data based on the given schema for persons, we can generate JSON data with the following fields: `name`, `givenname`, `familyname`, `email`, `phone`, and `organization`. Each of these fields will be filled with appropriate dummy data.
 
 Here's a Python script that you can run locally to generate this JSON file:
