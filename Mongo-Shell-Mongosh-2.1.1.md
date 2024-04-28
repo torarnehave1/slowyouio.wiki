@@ -123,3 +123,122 @@ This guide covered essential `mongosh` functionalities to help you manage MongoD
 Quick reference for all `mongosh` commands covered
 
  in the guide for easy access.
+
+Here's a basic guide to using `mongosh` version 2.1.1, categorized by common CRUD operations for databases, collections, and documents. This guide also includes instructions on counting documents, renaming collections, and adding fields to documents in a collection.
+
+### 1. Connecting to a MongoDB Instance
+
+First, you'll need to open your terminal and connect to your MongoDB instance using `mongosh`. If you're connecting to a local MongoDB server, you can simply type:
+
+```bash
+mongosh
+```
+
+To connect to a remote MongoDB instance, use:
+
+```bash
+mongosh "mongodb+srv://your-username:your-password@your-cluster-url/myDatabase"
+```
+
+Replace `your-username`, `your-password`, `your-cluster-url`, and `myDatabase` with your actual MongoDB credentials and database name.
+
+### 2. CRUD Operations
+
+#### Creating (C)
+
+- **Databases**: Switch to a non-existing database to create one:
+  ```javascript
+  use newDatabaseName
+  ```
+  This creates `newDatabaseName` if it doesn't exist.
+
+- **Collections**: Create a new collection:
+  ```javascript
+  db.createCollection("newCollectionName")
+  ```
+
+- **Documents**: Insert a document into a collection:
+  ```javascript
+  db.collectionName.insertOne({name: "John", age: 30})
+  ```
+
+#### Reading (R)
+
+- **List Databases**:
+  ```javascript
+  show dbs
+  ```
+
+- **List Collections**:
+  ```javascript
+  show collections
+  ```
+
+- **Find Documents**: Retrieve all documents within a collection:
+  ```javascript
+  db.collectionName.find({})
+  ```
+
+#### Updating (U)
+
+- **Add Fields to Documents**: Update a document to add a new field:
+  ```javascript
+  db.collectionName.updateMany({}, {$set: {newField: "value"}})
+  ```
+  This adds `newField` with the value `"value"` to all documents.
+
+- **Modify Documents**: Modify an existing document:
+  ```javascript
+  db.collectionName.updateOne({name: "John"}, {$set: {age: 31}})
+  ```
+
+#### Deleting (D)
+
+- **Delete Documents**: Remove a single document:
+  ```javascript
+  db.collectionName.deleteOne({name: "John"})
+  ```
+
+- **Delete All Documents**:
+  ```javascript
+  db.collectionName.deleteMany({})
+  ```
+
+### 3. Additional Useful Operations
+
+#### Counting Documents
+
+- **Count All Documents in a Collection**:
+  ```javascript
+  db.collectionName.countDocuments()
+  ```
+
+- **Count with Conditions**:
+  ```javascript
+  db.collectionName.countDocuments({age: {$gt: 20}})
+  ```
+
+#### Renaming Collections
+
+- **Rename a Collection**:
+  ```javascript
+  db.collectionName.renameCollection("newCollectionName")
+  ```
+
+#### Adding Fields to a Collection
+
+- **Add New Fields to All Documents**:
+  As shown above, use the `$set` operator in an `updateMany` command to add new fields to all documents:
+  ```javascript
+  db.collectionName.updateMany({}, {$set: {newFieldName: "defaultValue"}})
+  ```
+
+### 4. Exiting `mongosh`
+
+To exit `mongosh`, you can simply type:
+
+```bash
+exit
+```
+
+This guide covers the basic commands needed for managing databases, collections, and documents within `mongosh`, along with some additional operations that are commonly used. Be sure to replace placeholder values like `collectionName` and `newDatabaseName` with your actual database and collection names.
