@@ -174,6 +174,10 @@ To attach a new local folder to a GitHub repository, follow these steps:
    ```bash
    git remote add origin https://github.com/username/repository.git
    ```
+```bash
+git pull https://github.com/torarnehave1/slowyou.net main
+
+ ```
 
    Replace `https://github.com/username/repository.git` with the actual URL of your GitHub repository.
 
